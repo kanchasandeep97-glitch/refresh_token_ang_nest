@@ -1,0 +1,22 @@
+<div class="card dashboard-card">
+  <h1>Dashboard</h1>
+
+  <p *ngIf="user">
+    Signed in as <strong>{{ user.email }}</strong> (id: {{ user.id }})
+  </p>
+
+  <div *ngIf="error" class="error">{{ error }}</div>
+
+  <h3>Protected data (GET /api/dashboard)</h3>
+  <pre *ngIf="data">{{ data | json }}</pre>
+  <p *ngIf="!data && !error" class="muted">Loading…</p>
+
+  <p class="muted">
+    If the access token expires (15 min), the interceptor silently calls
+    <code>POST /auth/refresh</code> and retries — you stay on this page.
+  </p>
+
+  <button (click)="logout()" [disabled]="loggingOut">
+    {{ loggingOut ? 'Signing out…' : 'Logout' }}
+  </button>
+</div>

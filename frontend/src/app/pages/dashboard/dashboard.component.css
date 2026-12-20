@@ -1,0 +1,8 @@
+.dashboard-card {
+  width: 100%;
+  max-width: 640px;
+}
+
+.dashboard-card h1 {
+  margin-top: 0;
+}

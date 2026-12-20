@@ -1,0 +1,41 @@
+.layout {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+.topbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 14px 28px;
+  background: #1e293b;
+  border-bottom: 1px solid #334155;
+}
+
+.brand {
+  font-weight: 700;
+  font-size: 18px;
+  color: #e2e8f0;
+}
+
+.topbar nav {
+  display: flex;
+  gap: 20px;
+}
+
+.container {
+  flex: 1;
+  display: flex;
+  align-items: flex-start;
+  justify-content: center;
+  padding: 40px 20px;
+}
+
+.footer {
+  text-align: center;
+  padding: 14px;
+  color: #64748b;
+  font-size: 13px;
+  border-top: 1px solid #334155;
+}

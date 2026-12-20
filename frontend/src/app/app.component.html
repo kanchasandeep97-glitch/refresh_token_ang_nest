@@ -1,0 +1,18 @@
+<div class="layout">
+  <header class="topbar">
+    <a routerLink="/dashboard" class="brand">🔐 Refresh Token Demo</a>
+    <nav>
+      <a routerLink="/login">Login</a>
+      <a routerLink="/dashboard">Dashboard</a>
+    </nav>
+  </header>
+
+  <main class="container">
+    <router-outlet></router-outlet>
+  </main>
+
+  <footer class="footer">
+    Tokens are stored in <strong>httpOnly cookies</strong> — never in JavaScript,
+    localStorage, or Authorization headers.
+  </footer>
+</div>
